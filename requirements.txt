@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaboard
+requests
+beautifulsoup4
+python-dotenv
+sqlalchemy
+psycopg2-binary # Example for PostgreSQL, adjust as needed

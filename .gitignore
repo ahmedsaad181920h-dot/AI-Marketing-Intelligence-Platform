@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python/
+
+# Distribution / packaging
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Environments
+.env
+.venv
+env/
+venv/
+
+# IDEs and editors
+.idea/
+.vscode/
+*.swp
+*.bak
+
+# OS
+.DS_Store
+thumbs.db
+
+# Docker
+docker-compose.override.yml
+
+# Data
+*.csv
+*.json
+*.sqlite
+
+# Reports
+reports/
